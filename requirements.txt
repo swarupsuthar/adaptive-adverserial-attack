@@ -1,0 +1,6 @@
+numpy
+scipy
+tensorflow==1.15.0  
+deepspeech==0.9.3   
+soundfile
+librosa
